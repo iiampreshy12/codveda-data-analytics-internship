@@ -30,5 +30,5 @@ Datasets: Telecom Churn, Sample Sales Data
 Full project walkthrough covering all three levels :https://www.linkedin.com/posts/osagieduwaosagie12_codvedajourney-codvedaexperience-futurewithcodveda-ugcPost-7489436625983221760-hF0D/?utm_source=social_share_send&utm_medium=member_desktop_web&rcm=ACoAADnc1DIBCc6_JWs_WSAoNBFj4oeIanAofHM
 
 ##Author
-Precious Osagie (Preshy)
+Osagieduwa Precious Osagie
 :https://www.linkedin.com/in/osagieduwaosagie12?utm_source=share_via&utm_content=profile&utm_medium=member_ios
